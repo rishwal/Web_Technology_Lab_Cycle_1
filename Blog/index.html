@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Simple Blog</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">Simple Blog</h1>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container main-content">
+      <button id="toggle-form" class="add-post-toggle">Add New Post</button>
+
+      <div id="add-post-form" class="add-post-form hidden">
+        <h2>Add New Blog Post</h2>
+        <form id="post-form">
+          <div>
+            <label for="post-title">Title:</label>
+            <input type="text" id="post-title" required />
+          </div>
+
+          <div>
+            <label for="post-date">Date:</label>
+            <input type="date" id="post-date" required />
+          </div>
+
+          <div>
+            <label for="post-category">Category:</label>
+            <select id="post-category" required>
+              <option value="">Select a category</option>
+              <option value="Technology">Technology</option>
+              <option value="Travel">Travel</option>
+              <option value="Food">Food</option>
+              <option value="Lifestyle">Lifestyle</option>
+              <option value="Books">Books</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="post-content">Content:</label>
+            <textarea id="post-content" required></textarea>
+          </div>
+
+          <button type="submit">Publish Post</button>
+        </form>
+      </div>
+
+      <main class="blog-posts" id="blog-posts">
+        <article class="post">
+          <div class="post-meta">
+            <span class="post-date">June 15, 2023</span>
+            <span class="post-category">Technology</span>
+          </div>
+          <h2 class="post-title">
+            <a href="#">Getting Started with HTML and CSS</a>
+          </h2>
+          <p class="post-excerpt">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in
+            dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula...
+          </p>
+          <a href="#" class="read-more">Read More</a>
+        </article>
+
+        <article class="post">
+          <div class="post-meta">
+            <span class="post-date">June 10, 2023</span>
+            <span class="post-category">Travel</span>
+          </div>
+          <h2 class="post-title">
+            <a href="#">My Summer Adventure in the Mountains</a>
+          </h2>
+          <p class="post-excerpt">
+            Sed auctor est quis lobortis posuere. Fusce at quam at eros bibendum
+            mollis. Aenean porttitor, nibh vitae porttitor varius...
+          </p>
+          <a href="#" class="read-more">Read More</a>
+        </article>
+
+        <article class="post">
+          <div class="post-meta">
+            <span class="post-date">June 5, 2023</span>
+            <span class="post-category">Food</span>
+          </div>
+          <h2 class="post-title"><a href="#">Easy Homemade Pizza Recipe</a></h2>
+          <p class="post-excerpt">
+            Praesent commodo cursus magna, vel scelerisque nisl consectetur et.
+            Donec sed odio dui. Donec ullamcorper nulla non metus auctor
+            fringilla...
+          </p>
+          <a href="#" class="read-more">Read More</a>
+        </article>
+      </main>
+
+      <aside class="sidebar">
+        <div class="sidebar-widget">
+          <h3 class="widget-title">About Me</h3>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdZ0zgcxHOlMSLpmP6-4dDNO8D56sIFq3OOA&s"
+            alt="Author"
+            class="author-img"
+          />
+          <p class="widget-content">
+            Hi, I'm Jane Doe. I love writing about technology, travel, and food.
+            Welcome to my blog!
+          </p>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="widget-title">Categories</h3>
+          <ul class="category-list">
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Travel</a></li>
+            <li><a href="#">Food</a></li>
+            <li><a href="#">Lifestyle</a></li>
+            <li><a href="#">Books</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="widget-title">Subscribe</h3>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Your email address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2023 Simple Blog. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

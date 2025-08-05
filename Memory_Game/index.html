@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Matching Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Memory Matching Game</h1>
+      <div class="game-info">
+        <div class="stats">
+          <span>Moves: <span id="moves">0</span></span>
+          <span>Matches: <span id="matches">0</span>/8</span>
+        </div>
+        <button id="reset-btn">Reset Game</button>
+      </div>
+      <div class="game-board" id="game-board"></div>
+      <div class="timer">Time: <span id="time">00:00</span></div>
+    </div>
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <h2>Congratulations!</h2>
+        <p>
+          You completed the game in <span id="final-moves">0</span> moves and
+          <span id="final-time">00:00</span>!
+        </p>
+        <button id="play-again-btn">Play Again</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
